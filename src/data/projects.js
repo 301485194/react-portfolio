@@ -1,9 +1,9 @@
 const projects = [
   {
     id: 1,
-    title: "Portfolio Website",
-    img: "/images/project1.png",
-    description: "A personal React portfolio site highlighting my skills and projects.",
+    title: "Word Guessing Game",
+    description: "A fun and interactive JavaScript-based game where users try to guess a hidden word within a limited number of attempts. It includes features like lives, keyboard input, and real-time feedback — showcasing my skills in DOM manipulation and event handling.",
+    img: "/images/project1.png",   // screenshot in public/images/
     role: "Developer"
   },
   {
